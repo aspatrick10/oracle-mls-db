@@ -26,25 +26,19 @@
 
 ### Database Theme: Major League Soccer (MLS) Statistics
 
-**Purpose:** A comprehensive database system to track and analyze:
+**Purpose:** A comprehensive database system to track three main things:
 
 - Player information and demographics
-- Club data and team details
-- Player performance statistics across seasons
-
-**Key Features:**
-
-- 3 interconnected tables
-- Robust constraint system
-- Advanced views with complex queries
-- Automated ID generation
-- Performance optimization through indexing
+- Club information
+- Performance statistics across seasons
 
 ---
 
 ## 2. Database Design & Table Import
 
 #### Table 1: MLS_PLAYERS
+
+This table represents the players themselves — essentially, the people on the field. It stores:
 
 - **Primary Key:** PLAYER_ID
 - **Fields:** Player name, height, weight, date of birth, nationality, position
@@ -56,6 +50,8 @@
 
 #### Table 2: MLS_CLUBS
 
+This table captures information about the teams themselves. It stores:
+
 - **Primary Key:** CLUB_ID
 - **Fields:** Club name, slug, short name, abbreviation
 - **Import Method:** CSV import from [`clubs.csv`](data/clubs.csv)
@@ -65,6 +61,8 @@
 ---
 
 #### Table 3: MLS_PLAYER_STATS
+
+This table links players to clubs for a specific season and stores:
 
 - **Primary Key:** PLAYER_STAT_ID
 - **Fields:** Player short name, player ID, club ID, season, matches played, minutes played, goals, assists, shots on target, passes, pass accuracy
@@ -80,7 +78,9 @@
 ### Database Relationships
 
 - **MLS_PLAYERS** (1) ↔ (Many) **MLS_PLAYER_STATS**
+- Each player can have multiple statistical records
 - **MLS_CLUBS** (1) ↔ (Many) **MLS_PLAYER_STATS**
+- Each club can have many player stats associated with it
 
 The ER diagram illustrates the one-to-many relationships between players/clubs and their statistics.
 
@@ -176,7 +176,7 @@ The ER diagram illustrates the one-to-many relationships between players/clubs a
 
 ### Contains: Calculated Fields
 
-**Purpose:** Provides comprehensive player statistics with calculated performance metrics
+**Overview:** This view gives a clear picture of each player’s performance in a season and calculates goals per match and total contributions.
 
 **Calculated Fields:**
 
@@ -199,7 +199,7 @@ The ER diagram illustrates the one-to-many relationships between players/clubs a
 
 ### Contains: Functions and Grouping
 
-**Purpose:** Aggregate club-level statistics across all seasons
+**Overview:** This view aggregates club-level statistics across multiple seasons
 
 **SQL Functions Used:**
 
@@ -222,7 +222,7 @@ The ER diagram illustrates the one-to-many relationships between players/clubs a
 
 ### Contains: CASE Statements
 
-**Purpose:** Categorize players by performance level based on position
+**Purpose:** Classify players as Elite or World-Class based on their position
 
 **CASE Logic:**
 
@@ -246,14 +246,13 @@ Groups players by ID and position to calculate totals.
 
 ### Contains: Subquery
 
-**Purpose:** Identify players with pass accuracy above their club's average
+**Purpose:** Identify players who pass more accurately than their club’s average
 
 **Subquery Features:**
 
 - Correlated subquery in WHERE clause
 - Calculates club average pass accuracy
-- Filters players exceeding club average
-- Minimum 100 passes for statistical significance
+- Filters players exceeding that club average and with more than 100 passes
 
 ![Above Average Passers Query](screenshots/VIEW%20QUERY%20FOR%20MLS_ABOVE_AVG_PASSERS.png)
 
@@ -295,7 +294,7 @@ Groups players by ID and position to calculate totals.
 
 ### Autoincrement System Implementation
 
-**Purpose:** Automatically generate unique primary key values for new records
+**Purpose:** Automatically generate unique primary key values for new records. This ensures we have no duplicate records.
 
 **Implementation:**
 
