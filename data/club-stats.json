@@ -1,0 +1,212 @@
+[
+  {
+    "club_id": "MLS-CLU-000008",
+    "club_name": "Inter Miami CF",
+    "matches_played": 34,
+    "goals_scored": 81,
+    "goals_conceded": 55
+  },
+  {
+    "club_id": "MLS-CLU-00000F",
+    "club_name": "Chicago Fire FC",
+    "matches_played": 34,
+    "goals_scored": 68,
+    "goals_conceded": 60
+  },
+  {
+    "club_id": "MLS-CLU-00000C",
+    "club_name": "Vancouver Whitecaps FC",
+    "matches_played": 34,
+    "goals_scored": 66,
+    "goals_conceded": 38
+  },
+  {
+    "club_id": "MLS-CLU-000001",
+    "club_name": "Los Angeles Football Club",
+    "matches_played": 34,
+    "goals_scored": 65,
+    "goals_conceded": 40
+  },
+  {
+    "club_id": "MLS-CLU-000065",
+    "club_name": "San Diego FC",
+    "matches_played": 34,
+    "goals_scored": 64,
+    "goals_conceded": 41
+  },
+  {
+    "club_id": "MLS-CLU-00000O",
+    "club_name": "Orlando City",
+    "matches_played": 34,
+    "goals_scored": 63,
+    "goals_conceded": 51
+  },
+  {
+    "club_id": "MLS-CLU-00000Q",
+    "club_name": "San Jose Earthquakes",
+    "matches_played": 34,
+    "goals_scored": 60,
+    "goals_conceded": 63
+  },
+  {
+    "club_id": "MLS-CLU-000009",
+    "club_name": "Nashville SC",
+    "matches_played": 34,
+    "goals_scored": 58,
+    "goals_conceded": 45
+  },
+  {
+    "club_id": "MLS-CLU-000002",
+    "club_name": "Philadelphia Union",
+    "matches_played": 34,
+    "goals_scored": 57,
+    "goals_conceded": 35
+  },
+  {
+    "club_id": "MLS-CLU-00000S",
+    "club_name": "Seattle Sounders FC",
+    "matches_played": 34,
+    "goals_scored": 58,
+    "goals_conceded": 48
+  },
+  {
+    "club_id": "MLS-CLU-00000I",
+    "club_name": "Charlotte FC",
+    "matches_played": 34,
+    "goals_scored": 55,
+    "goals_conceded": 46
+  },
+  {
+    "club_id": "MLS-CLU-000007",
+    "club_name": "FC Cincinnati",
+    "matches_played": 34,
+    "goals_scored": 52,
+    "goals_conceded": 40
+  },
+  {
+    "club_id": "MLS-CLU-00000E",
+    "club_name": "Columbus Crew",
+    "matches_played": 34,
+    "goals_scored": 55,
+    "goals_conceded": 51
+  },
+  {
+    "club_id": "MLS-CLU-00000L",
+    "club_name": "Minnesota United FC",
+    "matches_played": 34,
+    "goals_scored": 56,
+    "goals_conceded": 39
+  },
+  {
+    "club_id": "MLS-CLU-000005",
+    "club_name": "FC Dallas",
+    "matches_played": 34,
+    "goals_scored": 52,
+    "goals_conceded": 55
+  },
+  {
+    "club_id": "MLS-CLU-000004",
+    "club_name": "New York City Football Club",
+    "matches_played": 34,
+    "goals_scored": 50,
+    "goals_conceded": 44
+  },
+  {
+    "club_id": "MLS-CLU-00000B",
+    "club_name": "New York Red Bulls",
+    "matches_played": 34,
+    "goals_scored": 48,
+    "goals_conceded": 47
+  },
+  {
+    "club_id": "MLS-CLU-00000G",
+    "club_name": "LA Galaxy",
+    "matches_played": 34,
+    "goals_scored": 46,
+    "goals_conceded": 66
+  },
+  {
+    "club_id": "MLS-CLU-00001L",
+    "club_name": "St. Louis CITY SC",
+    "matches_played": 34,
+    "goals_scored": 44,
+    "goals_conceded": 58
+  },
+  {
+    "club_id": "MLS-CLU-00000J",
+    "club_name": "Colorado Rapids",
+    "matches_played": 34,
+    "goals_scored": 44,
+    "goals_conceded": 56
+  },
+  {
+    "club_id": "MLS-CLU-00000K",
+    "club_name": "Sporting Kansas City",
+    "matches_played": 34,
+    "goals_scored": 46,
+    "goals_conceded": 70
+  },
+  {
+    "club_id": "MLS-CLU-00000H",
+    "club_name": "Houston Dynamo FC",
+    "matches_played": 34,
+    "goals_scored": 43,
+    "goals_conceded": 56
+  },
+  {
+    "club_id": "MLS-CLU-00000N",
+    "club_name": "New England Revolution",
+    "matches_played": 34,
+    "goals_scored": 44,
+    "goals_conceded": 51
+  },
+  {
+    "club_id": "MLS-CLU-00000P",
+    "club_name": "Portland Timbers",
+    "matches_played": 34,
+    "goals_scored": 41,
+    "goals_conceded": 48
+  },
+  {
+    "club_id": "MLS-CLU-00000R",
+    "club_name": "Real Salt Lake",
+    "matches_played": 34,
+    "goals_scored": 38,
+    "goals_conceded": 49
+  },
+  {
+    "club_id": "MLS-CLU-000003",
+    "club_name": "Austin FC",
+    "matches_played": 34,
+    "goals_scored": 37,
+    "goals_conceded": 45
+  },
+  {
+    "club_id": "MLS-CLU-00000A",
+    "club_name": "Atlanta United",
+    "matches_played": 34,
+    "goals_scored": 38,
+    "goals_conceded": 63
+  },
+  {
+    "club_id": "MLS-CLU-000006",
+    "club_name": "CF Montréal",
+    "matches_played": 34,
+    "goals_scored": 34,
+    "goals_conceded": 60
+  },
+  {
+    "club_id": "MLS-CLU-00000M",
+    "club_name": "Toronto FC",
+    "matches_played": 34,
+    "goals_scored": 37,
+    "goals_conceded": 44
+  },
+  {
+    "club_id": "MLS-CLU-00000D",
+    "club_name": "D.C. United",
+    "matches_played": 34,
+    "goals_scored": 30,
+    "goals_conceded": 66
+  }
+]

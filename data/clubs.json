@@ -1,0 +1,212 @@
+[
+  {
+    "club_id": 11690,
+    "fullName": "Los Angeles Football Club",
+    "slug": "los-angeles-football-club",
+    "shortName": "LAFC",
+    "abbreviation": "LAFC"
+  },
+  {
+    "club_id": 5513,
+    "fullName": "Philadelphia Union",
+    "slug": "philadelphia-union",
+    "shortName": "Philadelphia",
+    "abbreviation": "PHI"
+  },
+  {
+    "club_id": 15296,
+    "fullName": "Austin FC",
+    "slug": "austin-fc",
+    "shortName": "Austin",
+    "abbreviation": "ATX"
+  },
+  {
+    "club_id": 9668,
+    "fullName": "New York City Football Club",
+    "slug": "new-york-city-football-club",
+    "shortName": "NYC",
+    "abbreviation": "NYC"
+  },
+  {
+    "club_id": 1903,
+    "fullName": "FC Dallas",
+    "slug": "fc-dallas",
+    "shortName": "Dallas",
+    "abbreviation": "DAL"
+  },
+  {
+    "club_id": 1616,
+    "fullName": "CF Montréal",
+    "slug": "cf-montreal",
+    "shortName": "Montréal",
+    "abbreviation": "MTL"
+  },
+  {
+    "club_id": 11504,
+    "fullName": "FC Cincinnati",
+    "slug": "fc-cincinnati",
+    "shortName": "Cincinnati",
+    "abbreviation": "CIN"
+  },
+  {
+    "club_id": 14880,
+    "fullName": "Inter Miami CF",
+    "slug": "inter-miami-cf",
+    "shortName": "Miami",
+    "abbreviation": "MIA"
+  },
+  {
+    "club_id": 15154,
+    "fullName": "Nashville SC",
+    "slug": "nashville-sc",
+    "shortName": "Nashville",
+    "abbreviation": "NSH"
+  },
+  {
+    "club_id": 11091,
+    "fullName": "Atlanta United",
+    "slug": "atlanta-united",
+    "shortName": "Atlanta",
+    "abbreviation": "ATL"
+  },
+  {
+    "club_id": 399,
+    "fullName": "New York Red Bulls",
+    "slug": "new-york-red-bulls",
+    "shortName": "New York",
+    "abbreviation": "RBNY"
+  },
+  {
+    "club_id": 1708,
+    "fullName": "Vancouver Whitecaps FC",
+    "slug": "vancouver-whitecaps-fc",
+    "shortName": "Vancouver",
+    "abbreviation": "VAN"
+  },
+  {
+    "club_id": 1326,
+    "fullName": "D.C. United",
+    "slug": "d-c-united",
+    "shortName": "D.C.",
+    "abbreviation": "DC"
+  },
+  {
+    "club_id": 454,
+    "fullName": "Columbus Crew",
+    "slug": "columbus-crew",
+    "shortName": "Columbus",
+    "abbreviation": "CLB"
+  },
+  {
+    "club_id": 1207,
+    "fullName": "Chicago Fire FC",
+    "slug": "chicago-fire-fc",
+    "shortName": "Chicago",
+    "abbreviation": "CHI"
+  },
+  {
+    "club_id": 1230,
+    "fullName": "LA Galaxy",
+    "slug": "la-galaxy",
+    "shortName": "LA",
+    "abbreviation": "LA"
+  },
+  {
+    "club_id": 1897,
+    "fullName": "Houston Dynamo FC",
+    "slug": "houston-dynamo-fc",
+    "shortName": "Houston",
+    "abbreviation": "HOU"
+  },
+  {
+    "club_id": 16629,
+    "fullName": "Charlotte FC",
+    "slug": "charlotte-fc",
+    "shortName": "Charlotte",
+    "abbreviation": "CLT"
+  },
+  {
+    "club_id": 436,
+    "fullName": "Colorado Rapids",
+    "slug": "colorado-rapids",
+    "shortName": "Colorado",
+    "abbreviation": "COL"
+  },
+  {
+    "club_id": 421,
+    "fullName": "Sporting Kansas City",
+    "slug": "sporting-kansas-city",
+    "shortName": "Kansas City",
+    "abbreviation": "SKC"
+  },
+  {
+    "club_id": 6977,
+    "fullName": "Minnesota United FC",
+    "slug": "minnesota-united-fc",
+    "shortName": "Minnesota",
+    "abbreviation": "MIN"
+  },
+  {
+    "club_id": 2077,
+    "fullName": "Toronto FC",
+    "slug": "toronto-fc",
+    "shortName": "Toronto",
+    "abbreviation": "TOR"
+  },
+  {
+    "club_id": 928,
+    "fullName": "New England Revolution",
+    "slug": "new-england-revolution",
+    "shortName": "New England",
+    "abbreviation": "NE"
+  },
+  {
+    "club_id": 6900,
+    "fullName": "Orlando City",
+    "slug": "orlando-city-sc",
+    "shortName": "Orlando",
+    "abbreviation": "ORL"
+  },
+  {
+    "club_id": 1581,
+    "fullName": "Portland Timbers",
+    "slug": "portland-timbers",
+    "shortName": "Portland",
+    "abbreviation": "POR"
+  },
+  {
+    "club_id": 1131,
+    "fullName": "San Jose Earthquakes",
+    "slug": "san-jose-earthquakes",
+    "shortName": "San Jose",
+    "abbreviation": "SJ"
+  },
+  {
+    "club_id": 1899,
+    "fullName": "Real Salt Lake",
+    "slug": "real-salt-lake",
+    "shortName": "Salt Lake",
+    "abbreviation": "RSL"
+  },
+  {
+    "club_id": 3500,
+    "fullName": "Seattle Sounders FC",
+    "slug": "seattle-sounders-fc",
+    "shortName": "Seattle",
+    "abbreviation": "SEA"
+  },
+  {
+    "club_id": 17012,
+    "fullName": "St. Louis CITY SC",
+    "slug": "st-louis-city-sc",
+    "shortName": "St. Louis",
+    "abbreviation": "STL"
+  },
+  {
+    "club_id": 21280,
+    "fullName": "San Diego FC",
+    "slug": "san-diego-fc",
+    "shortName": "San Diego",
+    "abbreviation": "SD"
+  }
+]

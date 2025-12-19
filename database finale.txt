@@ -1,0 +1,25 @@
+---------- Database Finale ----------
+[DIDDIT: Developing Ideas Designing
+Databases in Teams]
+
+1. Design three tables (through import method)
+
+2. Create E-R diagrams for the tables
+3. Index the tables
+
+4. Provide constraints for each table
+  * Check constraints
+  * Null constraints
+
+5. Create four views that include joins
+  * One must include Calculated Fields
+  * One must include a Subquery
+  * One must include a Case
+  * One must include a Function and Grouping
+
+6. Create two reports
+  * One must be a chart
+
+7. Create an autoincrement system using sequences and triggers
+
+8. Present in December (12th or 19th?)

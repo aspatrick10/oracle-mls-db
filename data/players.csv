@@ -1,0 +1,31 @@
+﻿player_id,player_name,height,weight,dob,nationality,position
+1,Lionel Messi,170,67.1,6/24/87,Argentina,Forward
+2,Martín Ojeda,175,59.0,11/27/98,Argentina,Winger
+3,Tadeo Allende,183,78.0,2/20/99,Argentina,Winger
+4,Ezequiel Ponce,180,78.9,3/29/97,Argentina,Forward
+5,Hannes Wolf,178,68.9,4/16/99,Austria,Attacking Midfielder
+6,Hugo Cuypers,185,74.8,2/7/97,Belgium,Forward
+7,Evander Da Silva Ferreira,178,76.2,6/9/98,Brazil,Attacking Midfielder
+8,Rafael Navarro,183,83.9,4/14/00,Brazil,Forward
+9,Eric Maxim Choupo-Moting,191,89.8,3/23/89,Cameroon,Forward
+10,Cristian Arango,178,69.9,3/9/95,Colombia,Forward
+11,Alonso Martínez,178,72.1,10/15/98,Costa Rica,Winger
+12,Petar Musa,188,83.9,3/4/98,Croatia,Forward
+13,Marco Pašalić,178,73.9,9/14/00,Croatia,Winger
+14,Anders Dreyer,170,63.0,5/2/98,Denmark,Winger
+15,Philip Zinckernagel,175,73.0,12/16/94,Denmark,Winger
+16,Sam Surridge,188,82.1,7/28/98,England,Forward
+17,Denis Bouanga,180,71.2,11/11/94,Gabon,Forward
+18,Hany Mukhtar,173,68.9,3/21/95,Germany,Attacking Midfielder
+19,Prince Owusu,191,87.1,1/7/97,Germany,Forward
+20,Joseph Paintsil,170,69.9,2/1/98,Ghana,Winger
+21,Tai Baribo,180,78.0,1/15/98,Israel,Forward
+22,Idan Toklomati,178,,8/9/04,Israel,Forward
+23,Dejan Joveljić,183,74.8,8/7/99,Serbia,Forward
+24,Albert Rusnák,175,61.2,7/7/94,Slovakia,Midfielder
+25,Emil Forsberg,178,76.2,10/23/91,Sweden,Attacking Midfielder
+26,Kévin Denkey,180,81.2,11/30/00,Togo,Forward
+27,Brian White,180,83.9,2/3/96,United States,Forward
+28,Danny Musovski,183,77.1,11/30/95,United States,Forward
+29,Diego Rossi,170,64.9,3/5/98,Uruguay,Winger
+30,Josef Martínez,173,76.2,5/19/93,Venezuela,Forward
